@@ -1,8 +1,6 @@
 name: namer_app
 description: A new Flutter project.
-
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
-
+publish_to: 'none'
 version: 0.0.1+1
 
 environment:
@@ -11,15 +9,35 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-
+  
   english_words: ^4.0.0
   provider: ^6.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_launcher_icons: "^0.14.4"
 
-  flutter_lints: ^2.0.0
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/icon.jpg"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  web:
+    generate: true
+    image_path: "assets/icons/icon.jpg"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/icons/icon.jpg"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/icon.jpg"
+
+  flutter_lints: ^2.0.3
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   uses-material-design: true
